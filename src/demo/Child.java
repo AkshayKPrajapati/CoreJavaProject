@@ -7,6 +7,7 @@ public class Child extends Parent{
 	}
 	
 	public Child (int number) {
+		super(400);
 		System.out.println("Child Default Constructor");
 		System.out.println("Number : " + number );
 	}
